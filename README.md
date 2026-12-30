@@ -63,7 +63,6 @@ Dynamic Trust Passport Generated
        ▼
 Company Dashboard + Automated Alerts
 
----
 
 ### 🛠️ Proposed Tech Stack
 | Layer | Technology |
@@ -93,3 +92,4 @@ Company Dashboard + Automated Alerts
 * ✅ Core Python risk-scanning prototype (`scanner.py`) built for Round 1 proof-of-concept.
 * 🔜 Full FastAPI + React.js dashboard implementation, S3 evidence storage, and automated alert jobs.
 *
+
