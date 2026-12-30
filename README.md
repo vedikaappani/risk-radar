@@ -1,4 +1,4 @@
-# risk-radar
+
 
 # Risk Radar 🛡️
 > **Not a form filled once—a trust record that stays current.**  
@@ -62,3 +62,32 @@ Dynamic Trust Passport Generated
        │
        ▼
 Company Dashboard + Automated Alerts
+
+### 🛠️ Proposed Tech Stack
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend** | React.js |
+| **Backend** | Python (FastAPI) |
+| **Core Scanner** | Python (`scanner.py`) |
+| **Database** | PostgreSQL |
+| **Evidence Storage** | S3-compatible object storage |
+| **Scoring Engine** | Rule-based, explainable scoring |
+| **Security** | Role-based access control (RBAC) & encryption |
+| **Alerts** | Scheduled jobs + email notifications |
+
+---
+
+## 📈 Impact, Feasibility & Rollout Plan
+* **For Companies:** Spot weak vendors sooner and make better procurement decisions.
+* **For Vendors:** Fewer repeat follow-ups and a clear path to keep improving.
+* **For Security Teams:** Less manual chasing and one centralized place to review evidence.
+* **Feasibility & Pilot Path:** Built on a standard web stack starting with rule-based scoring; launching with a **pilot of 1 company and 5 vendors**, then expanding based on feedback.
+* **Proposed Revenue Model:** Company subscription (to be validated during the pilot).
+
+---
+
+## 🚀 Current Progress (Innerve 11 — Round 1)
+* ✅ Complete system architecture, UI dashboard mockup, and explainable scoring logic finalized.
+* ✅ Core Python risk-scanning prototype (`scanner.py`) built for Round 1 proof-of-concept.
+* 🔜 Full FastAPI + React.js dashboard implementation, S3 evidence storage, and automated alert jobs.
+*
