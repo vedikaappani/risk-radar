@@ -63,6 +63,8 @@ Dynamic Trust Passport Generated
        ▼
 Company Dashboard + Automated Alerts
 
+---
+
 ### 🛠️ Proposed Tech Stack
 | Layer | Technology |
 | :--- | :--- |
